@@ -1,0 +1,12 @@
+source_name: "OnTheMarket"
+target_sector: "Real Estate"
+target_region: "West Midlands"
+
+base_url: "https://www.onthemarket.com/agents/west-midlands/?agent-search-type=branches&frame-size=24&page={page}"
+start_page: 1
+end_page: 21
+
+output_raw_csv: "data/raw/onthemarket_agents_raw.csv"
+output_clean_csv: "data/processed/clean_onthemarket_agents.csv"
+output_excel: "data/processed/clean_onthemarket_agents.xlsx"
+output_table_name: "onthemarket_agents"
